@@ -1,31 +1,63 @@
 [
   {
     "id": "mod-git-github-exam-1",
-    "slug": "final-exam",
-    "title": "Git 与 GitHub 工程协作 核心期末综合自测",
-    "summary": "全面检验您对 Git 与 GitHub 工程协作 所有阶段知识体系的掌握程度。",
+    "slug": "basic-exam",
+    "title": "Git 与 GitHub 基础入门测验",
+    "summary": "覆盖仓库初始化、三区模型、clone/status 等基础命令与 Pull Request 基本概念，适合刚完成入门学习的同学摸底。",
     "difficulty": "easy",
     "questionIds": [
       "mod-git-github-q-1",
       "mod-git-github-q-2",
       "mod-git-github-q-3",
       "mod-git-github-q-4",
-      "mod-git-github-q-5",
-      "mod-git-github-q-6"
+      "mod-git-github-q-13",
+      "mod-git-github-q-15",
+      "mod-git-github-q-19",
+      "mod-git-github-q-20"
     ],
-    "timeLimitMinutes": 60,
+    "timeLimitMinutes": 15,
     "passingScore": 60
   },
   {
     "id": "mod-git-github-exam-2",
-    "slug": "basic-exam",
-    "title": "Git 与 GitHub 工程协作 基础概念快速评估",
-    "summary": "针对核心基础概念的摸底评估，题目精炼。",
-    "difficulty": "easy",
+    "slug": "advanced-exam",
+    "title": "Git 与 GitHub 进阶强化测验",
+    "summary": "聚焦分支合并、rebase、冲突解决、fetch/pull 区别、stash 与撤销操作等日常协作中的核心技能。",
+    "difficulty": "medium",
     "questionIds": [
-      "mod-git-github-q-1",
+      "mod-git-github-q-5",
+      "mod-git-github-q-6",
+      "mod-git-github-q-7",
+      "mod-git-github-q-8",
+      "mod-git-github-q-9",
+      "mod-git-github-q-10",
+      "mod-git-github-q-11",
+      "mod-git-github-q-16",
+      "mod-git-github-q-21",
+      "mod-git-github-q-23"
+    ],
+    "timeLimitMinutes": 20,
+    "passingScore": 60
+  },
+  {
+    "id": "mod-git-github-exam-3",
+    "slug": "final-exam",
+    "title": "Git 与 GitHub 综合模拟考试",
+    "summary": "综合考查 reset 三模式、公共分支撤销策略、Fork 开源工作流、GitHub Actions 触发机制等进阶与实战知识，模拟真实协作场景。",
+    "difficulty": "hard",
+    "questionIds": [
       "mod-git-github-q-2",
-      "mod-git-github-q-3"
+      "mod-git-github-q-6",
+      "mod-git-github-q-8",
+      "mod-git-github-q-10",
+      "mod-git-github-q-12",
+      "mod-git-github-q-14",
+      "mod-git-github-q-17",
+      "mod-git-github-q-18",
+      "mod-git-github-q-22",
+      "mod-git-github-q-23",
+      "mod-git-github-q-24",
+      "mod-git-github-q-16"
     ],
     "timeLimitMinutes": 30,
     "passingScore": 60

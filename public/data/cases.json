@@ -5,11 +5,7 @@
     "description": "通过初始化仓库掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-001816",
-      "gt-q-001880",
-      "gt-q-000418"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "初始化仓库"
     ],
@@ -29,11 +25,7 @@
     "description": "通过第一次提交掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-000074",
-      "gt-q-003190",
-      "gt-q-000717"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "第一次提交"
     ],
@@ -53,11 +45,7 @@
     "description": "通过连接远程仓库掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-001260",
-      "gt-q-002878",
-      "gt-q-002090"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "连接远程仓库"
     ],
@@ -77,11 +65,7 @@
     "description": "通过推送代码掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-001663",
-      "gt-q-001398",
-      "gt-q-003600"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "推送代码"
     ],
@@ -101,11 +85,7 @@
     "description": "通过分支创建掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-002929",
-      "gt-q-000746",
-      "gt-q-002937"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分支创建"
     ],
@@ -125,11 +105,7 @@
     "description": "通过切换分支掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-000268",
-      "gt-q-000239",
-      "gt-q-003463"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "切换分支"
     ],
@@ -149,11 +125,7 @@
     "description": "通过合并分支掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-003647",
-      "gt-q-003019",
-      "gt-q-002248"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "合并分支"
     ],
@@ -173,11 +145,7 @@
     "description": "通过合并冲突掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-001903",
-      "gt-q-003493",
-      "gt-q-002886"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "合并冲突"
     ],
@@ -197,11 +165,7 @@
     "description": "通过回滚提交掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-001727",
-      "gt-q-001944",
-      "gt-q-001458"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "回滚提交"
     ],
@@ -221,11 +185,7 @@
     "description": "通过恢复误删文件掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-002823",
-      "gt-q-002145",
-      "gt-q-001260"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "恢复误删文件"
     ],
@@ -245,11 +205,7 @@
     "description": "通过stash暂存掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-001293",
-      "gt-q-001456",
-      "gt-q-003187"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "stash暂存"
     ],
@@ -269,11 +225,7 @@
     "description": "通过创建PR掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-002398",
-      "gt-q-002317",
-      "gt-q-001025"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建PR"
     ],
@@ -293,11 +245,7 @@
     "description": "通过CodeReview掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-000204",
-      "gt-q-000483",
-      "gt-q-002249"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CodeReview"
     ],
@@ -317,11 +265,7 @@
     "description": "通过配置Actions掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-000529",
-      "gt-q-002469",
-      "gt-q-000317"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置Actions"
     ],
@@ -341,11 +285,7 @@
     "description": "通过部署Pages掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-002254",
-      "gt-q-002666",
-      "gt-q-001332"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署Pages"
     ],
@@ -365,11 +305,7 @@
     "description": "通过tag发布掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-000678",
-      "gt-q-001228",
-      "gt-q-000619"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "tag发布"
     ],
@@ -389,11 +325,7 @@
     "description": "通过Fork仓库掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-001826",
-      "gt-q-002312",
-      "gt-q-000215"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Fork仓库"
     ],
@@ -413,11 +345,7 @@
     "description": "通过多人协作掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-000777",
-      "gt-q-002390",
-      "gt-q-003041"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多人协作"
     ],
@@ -437,11 +365,7 @@
     "description": "通过开源贡献掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-001700",
-      "gt-q-001991",
-      "gt-q-001877"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "开源贡献"
     ],
@@ -461,11 +385,7 @@
     "description": "通过SSH配置掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-002175",
-      "gt-q-002326",
-      "gt-q-003033"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SSH配置"
     ],
@@ -485,11 +405,7 @@
     "description": "通过初始化仓库掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-001656",
-      "gt-q-002502",
-      "gt-q-003336"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "初始化仓库"
     ],
@@ -509,11 +425,7 @@
     "description": "通过第一次提交掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-000246",
-      "gt-q-000740",
-      "gt-q-000501"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "第一次提交"
     ],
@@ -533,11 +445,7 @@
     "description": "通过连接远程仓库掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-003036",
-      "gt-q-002342",
-      "gt-q-001066"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "连接远程仓库"
     ],
@@ -557,11 +465,7 @@
     "description": "通过推送代码掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-000018",
-      "gt-q-001363",
-      "gt-q-002742"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "推送代码"
     ],
@@ -581,11 +485,7 @@
     "description": "通过分支创建掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-002889",
-      "gt-q-003458",
-      "gt-q-001729"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分支创建"
     ],
@@ -605,11 +505,7 @@
     "description": "通过切换分支掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-001200",
-      "gt-q-002202",
-      "gt-q-001175"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "切换分支"
     ],
@@ -629,11 +525,7 @@
     "description": "通过合并分支掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-002980",
-      "gt-q-000298",
-      "gt-q-001995"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "合并分支"
     ],
@@ -653,11 +545,7 @@
     "description": "通过合并冲突掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-002043",
-      "gt-q-000948",
-      "gt-q-003080"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "合并冲突"
     ],
@@ -677,11 +565,7 @@
     "description": "通过回滚提交掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-000637",
-      "gt-q-000021",
-      "gt-q-001519"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "回滚提交"
     ],
@@ -701,11 +585,7 @@
     "description": "通过恢复误删文件掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-002090",
-      "gt-q-002467",
-      "gt-q-000041"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "恢复误删文件"
     ],
@@ -725,11 +605,7 @@
     "description": "通过stash暂存掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-000202",
-      "gt-q-001776",
-      "gt-q-001163"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "stash暂存"
     ],
@@ -749,11 +625,7 @@
     "description": "通过创建PR掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-002890",
-      "gt-q-000360",
-      "gt-q-001849"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建PR"
     ],
@@ -773,11 +645,7 @@
     "description": "通过CodeReview掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-001260",
-      "gt-q-001492",
-      "gt-q-000313"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CodeReview"
     ],
@@ -797,11 +665,7 @@
     "description": "通过配置Actions掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-003143",
-      "gt-q-002697",
-      "gt-q-002264"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置Actions"
     ],
@@ -821,11 +685,7 @@
     "description": "通过部署Pages掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-003351",
-      "gt-q-001736",
-      "gt-q-002178"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署Pages"
     ],
@@ -845,11 +705,7 @@
     "description": "通过tag发布掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-002494",
-      "gt-q-000080",
-      "gt-q-001517"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "tag发布"
     ],
@@ -869,11 +725,7 @@
     "description": "通过Fork仓库掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-000361",
-      "gt-q-002872",
-      "gt-q-002818"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Fork仓库"
     ],
@@ -893,11 +745,7 @@
     "description": "通过多人协作掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-003075",
-      "gt-q-003271",
-      "gt-q-003151"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多人协作"
     ],
@@ -917,11 +765,7 @@
     "description": "通过开源贡献掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-002182",
-      "gt-q-003536",
-      "gt-q-000837"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "开源贡献"
     ],
@@ -941,11 +785,7 @@
     "description": "通过SSH配置掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-001185",
-      "gt-q-003404",
-      "gt-q-003086"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SSH配置"
     ],
@@ -965,11 +805,7 @@
     "description": "通过初始化仓库掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-000053",
-      "gt-q-002884",
-      "gt-q-000847"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "初始化仓库"
     ],
@@ -989,11 +825,7 @@
     "description": "通过第一次提交掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-002755",
-      "gt-q-003570",
-      "gt-q-003276"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "第一次提交"
     ],
@@ -1013,11 +845,7 @@
     "description": "通过连接远程仓库掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-002089",
-      "gt-q-000462",
-      "gt-q-000972"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "连接远程仓库"
     ],
@@ -1037,11 +865,7 @@
     "description": "通过推送代码掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-001490",
-      "gt-q-002361",
-      "gt-q-003501"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "推送代码"
     ],
@@ -1061,11 +885,7 @@
     "description": "通过分支创建掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-002561",
-      "gt-q-000740",
-      "gt-q-003361"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分支创建"
     ],
@@ -1085,11 +905,7 @@
     "description": "通过切换分支掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-002872",
-      "gt-q-003604",
-      "gt-q-001779"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "切换分支"
     ],
@@ -1109,11 +925,7 @@
     "description": "通过合并分支掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-000926",
-      "gt-q-000130",
-      "gt-q-000827"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "合并分支"
     ],
@@ -1133,11 +945,7 @@
     "description": "通过合并冲突掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-003590",
-      "gt-q-000777",
-      "gt-q-000577"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "合并冲突"
     ],
@@ -1157,11 +965,7 @@
     "description": "通过回滚提交掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-000153",
-      "gt-q-001270",
-      "gt-q-002822"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "回滚提交"
     ],
@@ -1181,11 +985,7 @@
     "description": "通过恢复误删文件掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-002967",
-      "gt-q-001225",
-      "gt-q-001842"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "恢复误删文件"
     ],
@@ -1205,11 +1005,7 @@
     "description": "通过stash暂存掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-000245",
-      "gt-q-001970",
-      "gt-q-000061"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "stash暂存"
     ],
@@ -1229,11 +1025,7 @@
     "description": "通过创建PR掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-000818",
-      "gt-q-001262",
-      "gt-q-000895"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建PR"
     ],
@@ -1253,11 +1045,7 @@
     "description": "通过CodeReview掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-000223",
-      "gt-q-002769",
-      "gt-q-002762"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CodeReview"
     ],
@@ -1277,11 +1065,7 @@
     "description": "通过配置Actions掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-000942",
-      "gt-q-001875",
-      "gt-q-001658"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置Actions"
     ],
@@ -1301,11 +1085,7 @@
     "description": "通过部署Pages掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-001233",
-      "gt-q-001850",
-      "gt-q-002877"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署Pages"
     ],
@@ -1325,11 +1105,7 @@
     "description": "通过tag发布掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-002455",
-      "gt-q-002525",
-      "gt-q-000087"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "tag发布"
     ],
@@ -1349,11 +1125,7 @@
     "description": "通过Fork仓库掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-000875",
-      "gt-q-002178",
-      "gt-q-000373"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Fork仓库"
     ],
@@ -1373,11 +1145,7 @@
     "description": "通过多人协作掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-001680",
-      "gt-q-001554",
-      "gt-q-001793"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多人协作"
     ],
@@ -1397,11 +1165,7 @@
     "description": "通过开源贡献掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-001095",
-      "gt-q-000665",
-      "gt-q-000391"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "开源贡献"
     ],
@@ -1421,11 +1185,7 @@
     "description": "通过SSH配置掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-000578",
-      "gt-q-000362",
-      "gt-q-003109"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SSH配置"
     ],
@@ -1445,11 +1205,7 @@
     "description": "通过初始化仓库掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-000842",
-      "gt-q-001278",
-      "gt-q-001028"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "初始化仓库"
     ],
@@ -1469,11 +1225,7 @@
     "description": "通过第一次提交掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-000746",
-      "gt-q-002179",
-      "gt-q-002900"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "第一次提交"
     ],
@@ -1493,11 +1245,7 @@
     "description": "通过连接远程仓库掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-000182",
-      "gt-q-003631",
-      "gt-q-002025"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "连接远程仓库"
     ],
@@ -1517,11 +1265,7 @@
     "description": "通过推送代码掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-001382",
-      "gt-q-002512",
-      "gt-q-001129"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "推送代码"
     ],
@@ -1541,11 +1285,7 @@
     "description": "通过分支创建掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-001077",
-      "gt-q-003052",
-      "gt-q-002896"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分支创建"
     ],
@@ -1565,11 +1305,7 @@
     "description": "通过切换分支掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-002054",
-      "gt-q-002024",
-      "gt-q-003623"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "切换分支"
     ],
@@ -1589,11 +1325,7 @@
     "description": "通过合并分支掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-003090",
-      "gt-q-000459",
-      "gt-q-002236"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "合并分支"
     ],
@@ -1613,11 +1345,7 @@
     "description": "通过合并冲突掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-000665",
-      "gt-q-003243",
-      "gt-q-002315"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "合并冲突"
     ],
@@ -1637,11 +1365,7 @@
     "description": "通过回滚提交掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-002326",
-      "gt-q-001657",
-      "gt-q-000314"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "回滚提交"
     ],
@@ -1661,11 +1385,7 @@
     "description": "通过恢复误删文件掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-001078",
-      "gt-q-000281",
-      "gt-q-000992"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "恢复误删文件"
     ],
@@ -1685,11 +1405,7 @@
     "description": "通过stash暂存掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-002893",
-      "gt-q-003252",
-      "gt-q-002559"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "stash暂存"
     ],
@@ -1709,11 +1425,7 @@
     "description": "通过创建PR掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-001119",
-      "gt-q-001813",
-      "gt-q-000560"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建PR"
     ],
@@ -1733,11 +1445,7 @@
     "description": "通过CodeReview掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-001934",
-      "gt-q-001140",
-      "gt-q-002644"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CodeReview"
     ],
@@ -1757,11 +1465,7 @@
     "description": "通过配置Actions掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-001394",
-      "gt-q-001093",
-      "gt-q-001210"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置Actions"
     ],
@@ -1781,11 +1485,7 @@
     "description": "通过部署Pages掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-001516",
-      "gt-q-003646",
-      "gt-q-003123"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署Pages"
     ],
@@ -1805,11 +1505,7 @@
     "description": "通过tag发布掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-001634",
-      "gt-q-000363",
-      "gt-q-002032"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "tag发布"
     ],
@@ -1829,11 +1525,7 @@
     "description": "通过Fork仓库掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-000421",
-      "gt-q-003289",
-      "gt-q-001118"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Fork仓库"
     ],
@@ -1853,11 +1545,7 @@
     "description": "通过多人协作掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-003034",
-      "gt-q-001284",
-      "gt-q-002340"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多人协作"
     ],
@@ -1877,11 +1565,7 @@
     "description": "通过开源贡献掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-002855",
-      "gt-q-003215",
-      "gt-q-001456"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "开源贡献"
     ],
@@ -1901,11 +1585,7 @@
     "description": "通过SSH配置掌握Git",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "gt-q-002651",
-      "gt-q-000284",
-      "gt-q-002449"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SSH配置"
     ],
@@ -1925,11 +1605,7 @@
     "description": "通过初始化仓库掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000966",
-      "gt-q-000914",
-      "gt-q-001207"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "初始化仓库"
     ],
@@ -1949,11 +1625,7 @@
     "description": "通过第一次提交掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-001604",
-      "gt-q-001376",
-      "gt-q-000037"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "第一次提交"
     ],
@@ -1973,11 +1645,7 @@
     "description": "通过连接远程仓库掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-002286",
-      "gt-q-001239",
-      "gt-q-003033"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "连接远程仓库"
     ],
@@ -1997,11 +1665,7 @@
     "description": "通过推送代码掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000064",
-      "gt-q-000315",
-      "gt-q-000921"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "推送代码"
     ],
@@ -2021,11 +1685,7 @@
     "description": "通过分支创建掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000307",
-      "gt-q-002676",
-      "gt-q-001454"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分支创建"
     ],
@@ -2045,11 +1705,7 @@
     "description": "通过切换分支掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-002724",
-      "gt-q-003375",
-      "gt-q-002189"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "切换分支"
     ],
@@ -2069,11 +1725,7 @@
     "description": "通过合并分支掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-001708",
-      "gt-q-000368",
-      "gt-q-003456"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "合并分支"
     ],
@@ -2093,11 +1745,7 @@
     "description": "通过合并冲突掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000985",
-      "gt-q-000978",
-      "gt-q-000358"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "合并冲突"
     ],
@@ -2117,11 +1765,7 @@
     "description": "通过回滚提交掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000159",
-      "gt-q-000937",
-      "gt-q-002385"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "回滚提交"
     ],
@@ -2141,11 +1785,7 @@
     "description": "通过恢复误删文件掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-003186",
-      "gt-q-001877",
-      "gt-q-001167"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "恢复误删文件"
     ],
@@ -2165,11 +1805,7 @@
     "description": "通过stash暂存掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-001976",
-      "gt-q-000088",
-      "gt-q-001532"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "stash暂存"
     ],
@@ -2189,11 +1825,7 @@
     "description": "通过创建PR掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-003531",
-      "gt-q-003380",
-      "gt-q-002352"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建PR"
     ],
@@ -2213,11 +1845,7 @@
     "description": "通过CodeReview掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-003610",
-      "gt-q-002479",
-      "gt-q-001897"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CodeReview"
     ],
@@ -2237,11 +1865,7 @@
     "description": "通过配置Actions掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000382",
-      "gt-q-003183",
-      "gt-q-001938"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置Actions"
     ],
@@ -2261,11 +1885,7 @@
     "description": "通过部署Pages掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-003336",
-      "gt-q-002433",
-      "gt-q-001969"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署Pages"
     ],
@@ -2285,11 +1905,7 @@
     "description": "通过tag发布掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000836",
-      "gt-q-000436",
-      "gt-q-000141"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "tag发布"
     ],
@@ -2309,11 +1925,7 @@
     "description": "通过Fork仓库掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-001557",
-      "gt-q-003284",
-      "gt-q-000034"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Fork仓库"
     ],
@@ -2333,11 +1945,7 @@
     "description": "通过多人协作掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000996",
-      "gt-q-002098",
-      "gt-q-003121"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多人协作"
     ],
@@ -2357,11 +1965,7 @@
     "description": "通过开源贡献掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-001058",
-      "gt-q-002150",
-      "gt-q-002456"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "开源贡献"
     ],
@@ -2381,11 +1985,7 @@
     "description": "通过SSH配置掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000298",
-      "gt-q-002363",
-      "gt-q-000827"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SSH配置"
     ],
@@ -2405,11 +2005,7 @@
     "description": "通过初始化仓库掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-001646",
-      "gt-q-002960",
-      "gt-q-001262"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "初始化仓库"
     ],
@@ -2429,11 +2025,7 @@
     "description": "通过第一次提交掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000727",
-      "gt-q-001965",
-      "gt-q-003680"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "第一次提交"
     ],
@@ -2453,11 +2045,7 @@
     "description": "通过连接远程仓库掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-002817",
-      "gt-q-002781",
-      "gt-q-001701"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "连接远程仓库"
     ],
@@ -2477,11 +2065,7 @@
     "description": "通过推送代码掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-001141",
-      "gt-q-000448",
-      "gt-q-002025"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "推送代码"
     ],
@@ -2501,11 +2085,7 @@
     "description": "通过分支创建掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-003666",
-      "gt-q-002841",
-      "gt-q-000594"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分支创建"
     ],
@@ -2525,11 +2105,7 @@
     "description": "通过切换分支掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-001556",
-      "gt-q-000757",
-      "gt-q-001108"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "切换分支"
     ],
@@ -2549,11 +2125,7 @@
     "description": "通过合并分支掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000746",
-      "gt-q-001891",
-      "gt-q-002543"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "合并分支"
     ],
@@ -2573,11 +2145,7 @@
     "description": "通过合并冲突掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-001170",
-      "gt-q-003317",
-      "gt-q-000414"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "合并冲突"
     ],
@@ -2597,11 +2165,7 @@
     "description": "通过回滚提交掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000592",
-      "gt-q-001374",
-      "gt-q-001917"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "回滚提交"
     ],
@@ -2621,11 +2185,7 @@
     "description": "通过恢复误删文件掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-001871",
-      "gt-q-000545",
-      "gt-q-000771"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "恢复误删文件"
     ],
@@ -2645,11 +2205,7 @@
     "description": "通过stash暂存掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000042",
-      "gt-q-001531",
-      "gt-q-002920"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "stash暂存"
     ],
@@ -2669,11 +2225,7 @@
     "description": "通过创建PR掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-002493",
-      "gt-q-003592",
-      "gt-q-001395"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建PR"
     ],
@@ -2693,11 +2245,7 @@
     "description": "通过CodeReview掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-001989",
-      "gt-q-002206",
-      "gt-q-002313"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CodeReview"
     ],
@@ -2717,11 +2265,7 @@
     "description": "通过配置Actions掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000191",
-      "gt-q-002653",
-      "gt-q-000108"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置Actions"
     ],
@@ -2741,11 +2285,7 @@
     "description": "通过部署Pages掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-001007",
-      "gt-q-001204",
-      "gt-q-000498"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署Pages"
     ],
@@ -2765,11 +2305,7 @@
     "description": "通过tag发布掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000314",
-      "gt-q-001213",
-      "gt-q-003068"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "tag发布"
     ],
@@ -2789,11 +2325,7 @@
     "description": "通过Fork仓库掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-003269",
-      "gt-q-001792",
-      "gt-q-001741"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Fork仓库"
     ],
@@ -2813,11 +2345,7 @@
     "description": "通过多人协作掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000905",
-      "gt-q-001785",
-      "gt-q-002804"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多人协作"
     ],
@@ -2837,11 +2365,7 @@
     "description": "通过开源贡献掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000338",
-      "gt-q-000436",
-      "gt-q-001473"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "开源贡献"
     ],
@@ -2861,11 +2385,7 @@
     "description": "通过SSH配置掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-002786",
-      "gt-q-002264",
-      "gt-q-001215"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SSH配置"
     ],
@@ -2885,11 +2405,7 @@
     "description": "通过初始化仓库掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-002936",
-      "gt-q-001285",
-      "gt-q-001680"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "初始化仓库"
     ],
@@ -2909,11 +2425,7 @@
     "description": "通过第一次提交掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000180",
-      "gt-q-001989",
-      "gt-q-001314"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "第一次提交"
     ],
@@ -2933,11 +2445,7 @@
     "description": "通过连接远程仓库掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000787",
-      "gt-q-002158",
-      "gt-q-000955"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "连接远程仓库"
     ],
@@ -2957,11 +2465,7 @@
     "description": "通过推送代码掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-003204",
-      "gt-q-003311",
-      "gt-q-002399"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "推送代码"
     ],
@@ -2981,11 +2485,7 @@
     "description": "通过分支创建掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-002155",
-      "gt-q-001501",
-      "gt-q-000424"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分支创建"
     ],
@@ -3005,11 +2505,7 @@
     "description": "通过切换分支掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-003185",
-      "gt-q-001701",
-      "gt-q-002761"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "切换分支"
     ],
@@ -3029,11 +2525,7 @@
     "description": "通过合并分支掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-002809",
-      "gt-q-000909",
-      "gt-q-000977"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "合并分支"
     ],
@@ -3053,11 +2545,7 @@
     "description": "通过合并冲突掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-001466",
-      "gt-q-000039",
-      "gt-q-001956"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "合并冲突"
     ],
@@ -3077,11 +2565,7 @@
     "description": "通过回滚提交掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-003372",
-      "gt-q-002092",
-      "gt-q-001112"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "回滚提交"
     ],
@@ -3101,11 +2585,7 @@
     "description": "通过恢复误删文件掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-001216",
-      "gt-q-000146",
-      "gt-q-000553"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "恢复误删文件"
     ],
@@ -3125,11 +2605,7 @@
     "description": "通过stash暂存掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-001818",
-      "gt-q-003540",
-      "gt-q-000077"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "stash暂存"
     ],
@@ -3149,11 +2625,7 @@
     "description": "通过创建PR掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000359",
-      "gt-q-000453",
-      "gt-q-002153"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建PR"
     ],
@@ -3173,11 +2645,7 @@
     "description": "通过CodeReview掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-003222",
-      "gt-q-002923",
-      "gt-q-002274"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CodeReview"
     ],
@@ -3197,11 +2665,7 @@
     "description": "通过配置Actions掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-003131",
-      "gt-q-000685",
-      "gt-q-003159"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置Actions"
     ],
@@ -3221,11 +2685,7 @@
     "description": "通过部署Pages掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000507",
-      "gt-q-001901",
-      "gt-q-001381"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署Pages"
     ],
@@ -3245,11 +2705,7 @@
     "description": "通过tag发布掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-001716",
-      "gt-q-003421",
-      "gt-q-000541"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "tag发布"
     ],
@@ -3269,11 +2725,7 @@
     "description": "通过Fork仓库掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-002915",
-      "gt-q-002430",
-      "gt-q-000896"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Fork仓库"
     ],
@@ -3293,11 +2745,7 @@
     "description": "通过多人协作掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-001811",
-      "gt-q-002750",
-      "gt-q-000641"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多人协作"
     ],
@@ -3317,11 +2765,7 @@
     "description": "通过开源贡献掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000982",
-      "gt-q-000997",
-      "gt-q-001761"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "开源贡献"
     ],
@@ -3341,11 +2785,7 @@
     "description": "通过SSH配置掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000371",
-      "gt-q-000094",
-      "gt-q-000670"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SSH配置"
     ],
@@ -3365,11 +2805,7 @@
     "description": "通过初始化仓库掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-003484",
-      "gt-q-000689",
-      "gt-q-001873"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "初始化仓库"
     ],
@@ -3389,11 +2825,7 @@
     "description": "通过第一次提交掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-003531",
-      "gt-q-001159",
-      "gt-q-000232"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "第一次提交"
     ],
@@ -3413,11 +2845,7 @@
     "description": "通过连接远程仓库掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000258",
-      "gt-q-003533",
-      "gt-q-002541"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "连接远程仓库"
     ],
@@ -3437,11 +2865,7 @@
     "description": "通过推送代码掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000729",
-      "gt-q-000354",
-      "gt-q-001980"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "推送代码"
     ],
@@ -3461,11 +2885,7 @@
     "description": "通过分支创建掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-001145",
-      "gt-q-002092",
-      "gt-q-003388"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分支创建"
     ],
@@ -3485,11 +2905,7 @@
     "description": "通过切换分支掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000710",
-      "gt-q-001268",
-      "gt-q-002131"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "切换分支"
     ],
@@ -3509,11 +2925,7 @@
     "description": "通过合并分支掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000545",
-      "gt-q-002273",
-      "gt-q-000630"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "合并分支"
     ],
@@ -3533,11 +2945,7 @@
     "description": "通过合并冲突掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000249",
-      "gt-q-000971",
-      "gt-q-001810"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "合并冲突"
     ],
@@ -3557,11 +2965,7 @@
     "description": "通过回滚提交掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000691",
-      "gt-q-002856",
-      "gt-q-002487"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "回滚提交"
     ],
@@ -3581,11 +2985,7 @@
     "description": "通过恢复误删文件掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000081",
-      "gt-q-000235",
-      "gt-q-002943"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "恢复误删文件"
     ],
@@ -3605,11 +3005,7 @@
     "description": "通过stash暂存掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-001910",
-      "gt-q-002771",
-      "gt-q-003470"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "stash暂存"
     ],
@@ -3629,11 +3025,7 @@
     "description": "通过创建PR掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000426",
-      "gt-q-000490",
-      "gt-q-000715"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建PR"
     ],
@@ -3653,11 +3045,7 @@
     "description": "通过CodeReview掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-003269",
-      "gt-q-003171",
-      "gt-q-001804"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CodeReview"
     ],
@@ -3677,11 +3065,7 @@
     "description": "通过配置Actions掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-003355",
-      "gt-q-000880",
-      "gt-q-001303"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置Actions"
     ],
@@ -3701,11 +3085,7 @@
     "description": "通过部署Pages掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-002704",
-      "gt-q-002402",
-      "gt-q-000777"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署Pages"
     ],
@@ -3725,11 +3105,7 @@
     "description": "通过tag发布掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000895",
-      "gt-q-001943",
-      "gt-q-003175"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "tag发布"
     ],
@@ -3749,11 +3125,7 @@
     "description": "通过Fork仓库掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-003151",
-      "gt-q-001760",
-      "gt-q-000879"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Fork仓库"
     ],
@@ -3773,11 +3145,7 @@
     "description": "通过多人协作掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-002358",
-      "gt-q-000194",
-      "gt-q-003585"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多人协作"
     ],
@@ -3797,11 +3165,7 @@
     "description": "通过开源贡献掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000379",
-      "gt-q-003126",
-      "gt-q-001196"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "开源贡献"
     ],
@@ -3821,11 +3185,7 @@
     "description": "通过SSH配置掌握Git",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "gt-q-000737",
-      "gt-q-001190",
-      "gt-q-001710"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SSH配置"
     ],
@@ -3845,11 +3205,7 @@
     "description": "通过初始化仓库掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-002931",
-      "gt-q-002951",
-      "gt-q-000445"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "初始化仓库"
     ],
@@ -3869,11 +3225,7 @@
     "description": "通过第一次提交掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-000220",
-      "gt-q-001525",
-      "gt-q-000142"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "第一次提交"
     ],
@@ -3893,11 +3245,7 @@
     "description": "通过连接远程仓库掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-002341",
-      "gt-q-000593",
-      "gt-q-003414"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "连接远程仓库"
     ],
@@ -3917,11 +3265,7 @@
     "description": "通过推送代码掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-003135",
-      "gt-q-001418",
-      "gt-q-002995"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "推送代码"
     ],
@@ -3941,11 +3285,7 @@
     "description": "通过分支创建掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-003084",
-      "gt-q-000201",
-      "gt-q-001969"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分支创建"
     ],
@@ -3965,11 +3305,7 @@
     "description": "通过切换分支掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-003127",
-      "gt-q-003554",
-      "gt-q-001291"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "切换分支"
     ],
@@ -3989,11 +3325,7 @@
     "description": "通过合并分支掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-001333",
-      "gt-q-001582",
-      "gt-q-003213"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "合并分支"
     ],
@@ -4013,11 +3345,7 @@
     "description": "通过合并冲突掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-001672",
-      "gt-q-001584",
-      "gt-q-003307"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "合并冲突"
     ],
@@ -4037,11 +3365,7 @@
     "description": "通过回滚提交掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-002601",
-      "gt-q-003324",
-      "gt-q-000396"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "回滚提交"
     ],
@@ -4061,11 +3385,7 @@
     "description": "通过恢复误删文件掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-000198",
-      "gt-q-002377",
-      "gt-q-000522"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "恢复误删文件"
     ],
@@ -4085,11 +3405,7 @@
     "description": "通过stash暂存掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-000266",
-      "gt-q-003365",
-      "gt-q-001508"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "stash暂存"
     ],
@@ -4109,11 +3425,7 @@
     "description": "通过创建PR掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-003565",
-      "gt-q-002953",
-      "gt-q-003016"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建PR"
     ],
@@ -4133,11 +3445,7 @@
     "description": "通过CodeReview掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-001871",
-      "gt-q-002861",
-      "gt-q-003688"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CodeReview"
     ],
@@ -4157,11 +3465,7 @@
     "description": "通过配置Actions掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-003373",
-      "gt-q-002261",
-      "gt-q-001086"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置Actions"
     ],
@@ -4181,11 +3485,7 @@
     "description": "通过部署Pages掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-001832",
-      "gt-q-000128",
-      "gt-q-002861"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署Pages"
     ],
@@ -4205,11 +3505,7 @@
     "description": "通过tag发布掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-003524",
-      "gt-q-000938",
-      "gt-q-000167"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "tag发布"
     ],
@@ -4229,11 +3525,7 @@
     "description": "通过Fork仓库掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-001518",
-      "gt-q-001691",
-      "gt-q-000552"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Fork仓库"
     ],
@@ -4253,11 +3545,7 @@
     "description": "通过多人协作掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-001777",
-      "gt-q-001152",
-      "gt-q-003499"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多人协作"
     ],
@@ -4277,11 +3565,7 @@
     "description": "通过开源贡献掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-000729",
-      "gt-q-001259",
-      "gt-q-002803"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "开源贡献"
     ],
@@ -4301,11 +3585,7 @@
     "description": "通过SSH配置掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-001526",
-      "gt-q-002339",
-      "gt-q-001068"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SSH配置"
     ],
@@ -4325,11 +3605,7 @@
     "description": "通过初始化仓库掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-002950",
-      "gt-q-000737",
-      "gt-q-002062"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "初始化仓库"
     ],
@@ -4349,11 +3625,7 @@
     "description": "通过第一次提交掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-000547",
-      "gt-q-001031",
-      "gt-q-000743"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "第一次提交"
     ],
@@ -4373,11 +3645,7 @@
     "description": "通过连接远程仓库掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-001805",
-      "gt-q-002303",
-      "gt-q-001565"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "连接远程仓库"
     ],
@@ -4397,11 +3665,7 @@
     "description": "通过推送代码掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-003219",
-      "gt-q-003397",
-      "gt-q-001288"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "推送代码"
     ],
@@ -4421,11 +3685,7 @@
     "description": "通过分支创建掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-003034",
-      "gt-q-001052",
-      "gt-q-002399"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分支创建"
     ],
@@ -4445,11 +3705,7 @@
     "description": "通过切换分支掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-001882",
-      "gt-q-000871",
-      "gt-q-001500"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "切换分支"
     ],
@@ -4469,11 +3725,7 @@
     "description": "通过合并分支掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-003292",
-      "gt-q-000130",
-      "gt-q-000735"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "合并分支"
     ],
@@ -4493,11 +3745,7 @@
     "description": "通过合并冲突掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-001388",
-      "gt-q-003509",
-      "gt-q-002591"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "合并冲突"
     ],
@@ -4517,11 +3765,7 @@
     "description": "通过回滚提交掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-001988",
-      "gt-q-003563",
-      "gt-q-001758"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "回滚提交"
     ],
@@ -4541,11 +3785,7 @@
     "description": "通过恢复误删文件掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-002842",
-      "gt-q-002258",
-      "gt-q-000808"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "恢复误删文件"
     ],
@@ -4565,11 +3805,7 @@
     "description": "通过stash暂存掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-002222",
-      "gt-q-000416",
-      "gt-q-000119"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "stash暂存"
     ],
@@ -4589,11 +3825,7 @@
     "description": "通过创建PR掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-000469",
-      "gt-q-000359",
-      "gt-q-002068"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建PR"
     ],
@@ -4613,11 +3845,7 @@
     "description": "通过CodeReview掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-000931",
-      "gt-q-003467",
-      "gt-q-000242"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CodeReview"
     ],
@@ -4637,11 +3865,7 @@
     "description": "通过配置Actions掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-000455",
-      "gt-q-003236",
-      "gt-q-000670"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置Actions"
     ],
@@ -4661,11 +3885,7 @@
     "description": "通过部署Pages掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-000148",
-      "gt-q-001907",
-      "gt-q-000578"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署Pages"
     ],
@@ -4685,11 +3905,7 @@
     "description": "通过tag发布掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-000294",
-      "gt-q-000020",
-      "gt-q-001647"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "tag发布"
     ],
@@ -4709,11 +3925,7 @@
     "description": "通过Fork仓库掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-000130",
-      "gt-q-001002",
-      "gt-q-002914"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Fork仓库"
     ],
@@ -4733,11 +3945,7 @@
     "description": "通过多人协作掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-002556",
-      "gt-q-000456",
-      "gt-q-001333"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多人协作"
     ],
@@ -4757,11 +3965,7 @@
     "description": "通过开源贡献掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-002227",
-      "gt-q-002753",
-      "gt-q-002082"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "开源贡献"
     ],
@@ -4781,11 +3985,7 @@
     "description": "通过SSH配置掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-002242",
-      "gt-q-002920",
-      "gt-q-001911"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SSH配置"
     ],
@@ -4805,11 +4005,7 @@
     "description": "通过初始化仓库掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-001286",
-      "gt-q-000964",
-      "gt-q-003049"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "初始化仓库"
     ],
@@ -4829,11 +4025,7 @@
     "description": "通过第一次提交掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-001991",
-      "gt-q-002485",
-      "gt-q-000802"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "第一次提交"
     ],
@@ -4853,11 +4045,7 @@
     "description": "通过连接远程仓库掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-003307",
-      "gt-q-000164",
-      "gt-q-001965"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "连接远程仓库"
     ],
@@ -4877,11 +4065,7 @@
     "description": "通过推送代码掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-002216",
-      "gt-q-002552",
-      "gt-q-000188"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "推送代码"
     ],
@@ -4901,11 +4085,7 @@
     "description": "通过分支创建掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-001602",
-      "gt-q-000937",
-      "gt-q-000515"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分支创建"
     ],
@@ -4925,11 +4105,7 @@
     "description": "通过切换分支掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-000861",
-      "gt-q-000311",
-      "gt-q-003380"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "切换分支"
     ],
@@ -4949,11 +4125,7 @@
     "description": "通过合并分支掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-000913",
-      "gt-q-002296",
-      "gt-q-002891"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "合并分支"
     ],
@@ -4973,11 +4145,7 @@
     "description": "通过合并冲突掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-002638",
-      "gt-q-001243",
-      "gt-q-001332"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "合并冲突"
     ],
@@ -4997,11 +4165,7 @@
     "description": "通过回滚提交掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-002716",
-      "gt-q-000780",
-      "gt-q-002982"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "回滚提交"
     ],
@@ -5021,11 +4185,7 @@
     "description": "通过恢复误删文件掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-001990",
-      "gt-q-001432",
-      "gt-q-001804"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "恢复误删文件"
     ],
@@ -5045,11 +4205,7 @@
     "description": "通过stash暂存掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-001812",
-      "gt-q-000500",
-      "gt-q-001899"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "stash暂存"
     ],
@@ -5069,11 +4225,7 @@
     "description": "通过创建PR掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-003511",
-      "gt-q-001794",
-      "gt-q-001997"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建PR"
     ],
@@ -5093,11 +4245,7 @@
     "description": "通过CodeReview掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-003455",
-      "gt-q-000014",
-      "gt-q-001481"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CodeReview"
     ],
@@ -5117,11 +4265,7 @@
     "description": "通过配置Actions掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-003399",
-      "gt-q-002892",
-      "gt-q-000798"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置Actions"
     ],
@@ -5141,11 +4285,7 @@
     "description": "通过部署Pages掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-001938",
-      "gt-q-003264",
-      "gt-q-003640"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署Pages"
     ],
@@ -5165,11 +4305,7 @@
     "description": "通过tag发布掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-001159",
-      "gt-q-000472",
-      "gt-q-001041"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "tag发布"
     ],
@@ -5189,11 +4325,7 @@
     "description": "通过Fork仓库掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-000406",
-      "gt-q-002942",
-      "gt-q-000352"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Fork仓库"
     ],
@@ -5213,11 +4345,7 @@
     "description": "通过多人协作掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-002894",
-      "gt-q-000564",
-      "gt-q-002781"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多人协作"
     ],
@@ -5237,11 +4365,7 @@
     "description": "通过开源贡献掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-000149",
-      "gt-q-002372",
-      "gt-q-002130"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "开源贡献"
     ],
@@ -5261,11 +4385,7 @@
     "description": "通过SSH配置掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-000876",
-      "gt-q-001474",
-      "gt-q-001958"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SSH配置"
     ],
@@ -5285,11 +4405,7 @@
     "description": "通过初始化仓库掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-000327",
-      "gt-q-001503",
-      "gt-q-001567"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "初始化仓库"
     ],
@@ -5309,11 +4425,7 @@
     "description": "通过第一次提交掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-002291",
-      "gt-q-003296",
-      "gt-q-000095"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "第一次提交"
     ],
@@ -5333,11 +4445,7 @@
     "description": "通过连接远程仓库掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-002803",
-      "gt-q-001197",
-      "gt-q-002564"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "连接远程仓库"
     ],
@@ -5357,11 +4465,7 @@
     "description": "通过推送代码掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-002757",
-      "gt-q-001091",
-      "gt-q-003352"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "推送代码"
     ],
@@ -5381,11 +4485,7 @@
     "description": "通过分支创建掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-000927",
-      "gt-q-002405",
-      "gt-q-000655"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分支创建"
     ],
@@ -5405,11 +4505,7 @@
     "description": "通过切换分支掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-002576",
-      "gt-q-001563",
-      "gt-q-001022"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "切换分支"
     ],
@@ -5429,11 +4525,7 @@
     "description": "通过合并分支掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-002193",
-      "gt-q-001095",
-      "gt-q-000217"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "合并分支"
     ],
@@ -5453,11 +4545,7 @@
     "description": "通过合并冲突掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-000335",
-      "gt-q-003677",
-      "gt-q-002988"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "合并冲突"
     ],
@@ -5477,11 +4565,7 @@
     "description": "通过回滚提交掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-003362",
-      "gt-q-003554",
-      "gt-q-002746"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "回滚提交"
     ],
@@ -5501,11 +4585,7 @@
     "description": "通过恢复误删文件掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-001339",
-      "gt-q-001401",
-      "gt-q-001773"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "恢复误删文件"
     ],
@@ -5525,11 +4605,7 @@
     "description": "通过stash暂存掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-001305",
-      "gt-q-002963",
-      "gt-q-001863"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "stash暂存"
     ],
@@ -5549,11 +4625,7 @@
     "description": "通过创建PR掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-002793",
-      "gt-q-003050",
-      "gt-q-000170"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建PR"
     ],
@@ -5573,11 +4645,7 @@
     "description": "通过CodeReview掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-002295",
-      "gt-q-002707",
-      "gt-q-002204"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CodeReview"
     ],
@@ -5597,11 +4665,7 @@
     "description": "通过配置Actions掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-000838",
-      "gt-q-002652",
-      "gt-q-001524"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置Actions"
     ],
@@ -5621,11 +4685,7 @@
     "description": "通过部署Pages掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-001442",
-      "gt-q-003032",
-      "gt-q-001297"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署Pages"
     ],
@@ -5645,11 +4705,7 @@
     "description": "通过tag发布掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-002966",
-      "gt-q-001527",
-      "gt-q-000567"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "tag发布"
     ],
@@ -5669,11 +4725,7 @@
     "description": "通过Fork仓库掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-002781",
-      "gt-q-002052",
-      "gt-q-002028"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Fork仓库"
     ],
@@ -5693,11 +4745,7 @@
     "description": "通过多人协作掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-003421",
-      "gt-q-002445",
-      "gt-q-002106"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多人协作"
     ],
@@ -5717,11 +4765,7 @@
     "description": "通过开源贡献掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-001885",
-      "gt-q-002830",
-      "gt-q-002057"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "开源贡献"
     ],
@@ -5741,11 +4785,7 @@
     "description": "通过SSH配置掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-003441",
-      "gt-q-003150",
-      "gt-q-000335"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SSH配置"
     ],
@@ -5765,11 +4805,7 @@
     "description": "通过初始化仓库掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-001000",
-      "gt-q-002419",
-      "gt-q-001207"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "初始化仓库"
     ],
@@ -5789,11 +4825,7 @@
     "description": "通过第一次提交掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-001976",
-      "gt-q-003546",
-      "gt-q-001841"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "第一次提交"
     ],
@@ -5813,11 +4845,7 @@
     "description": "通过连接远程仓库掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-001753",
-      "gt-q-003146",
-      "gt-q-001020"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "连接远程仓库"
     ],
@@ -5837,11 +4865,7 @@
     "description": "通过推送代码掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-002644",
-      "gt-q-001497",
-      "gt-q-001367"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "推送代码"
     ],
@@ -5861,11 +4885,7 @@
     "description": "通过分支创建掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-000034",
-      "gt-q-002811",
-      "gt-q-000559"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分支创建"
     ],
@@ -5885,11 +4905,7 @@
     "description": "通过切换分支掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-001304",
-      "gt-q-001522",
-      "gt-q-000898"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "切换分支"
     ],
@@ -5909,11 +4925,7 @@
     "description": "通过合并分支掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-003421",
-      "gt-q-000153",
-      "gt-q-002396"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "合并分支"
     ],
@@ -5933,11 +4945,7 @@
     "description": "通过合并冲突掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-000256",
-      "gt-q-003388",
-      "gt-q-000841"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "合并冲突"
     ],
@@ -5957,11 +4965,7 @@
     "description": "通过回滚提交掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-003398",
-      "gt-q-001476",
-      "gt-q-001324"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "回滚提交"
     ],
@@ -5981,11 +4985,7 @@
     "description": "通过恢复误删文件掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-000287",
-      "gt-q-002066",
-      "gt-q-003548"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "恢复误删文件"
     ],
@@ -6005,11 +5005,7 @@
     "description": "通过stash暂存掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-000657",
-      "gt-q-002439",
-      "gt-q-002851"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "stash暂存"
     ],
@@ -6029,11 +5025,7 @@
     "description": "通过创建PR掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-002131",
-      "gt-q-001214",
-      "gt-q-000148"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建PR"
     ],
@@ -6053,11 +5045,7 @@
     "description": "通过CodeReview掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-002586",
-      "gt-q-003286",
-      "gt-q-000884"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CodeReview"
     ],
@@ -6077,11 +5065,7 @@
     "description": "通过配置Actions掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-001116",
-      "gt-q-001740",
-      "gt-q-002053"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置Actions"
     ],
@@ -6101,11 +5085,7 @@
     "description": "通过部署Pages掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-002175",
-      "gt-q-002588",
-      "gt-q-002663"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署Pages"
     ],
@@ -6125,11 +5105,7 @@
     "description": "通过tag发布掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-001354",
-      "gt-q-000201",
-      "gt-q-000067"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "tag发布"
     ],
@@ -6149,11 +5125,7 @@
     "description": "通过Fork仓库掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-000766",
-      "gt-q-002626",
-      "gt-q-002206"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Fork仓库"
     ],
@@ -6173,11 +5145,7 @@
     "description": "通过多人协作掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-003170",
-      "gt-q-000388",
-      "gt-q-003534"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多人协作"
     ],
@@ -6197,11 +5165,7 @@
     "description": "通过开源贡献掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-002602",
-      "gt-q-000374",
-      "gt-q-000187"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "开源贡献"
     ],
@@ -6221,11 +5185,7 @@
     "description": "通过SSH配置掌握Git",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "gt-q-001048",
-      "gt-q-000778",
-      "gt-q-000068"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SSH配置"
     ],
