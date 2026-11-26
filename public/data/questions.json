@@ -67,8 +67,10 @@
       "暂存区"
     ],
     "difficulty": "easy",
-    "chapter": "mod-git-github-c-2",
-    "knowledge_points": [],
+    "chapter": "mod-git-github-c-1",
+    "knowledge_points": [
+      "gt-kp-0006"
+    ],
     "estimated_time": 2
   },
   {
@@ -104,7 +106,9 @@
     ],
     "difficulty": "easy",
     "chapter": "mod-git-github-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "gt-kp-0008"
+    ],
     "estimated_time": 2
   },
   {
@@ -175,7 +179,7 @@
       "历史修改"
     ],
     "difficulty": "medium",
-    "chapter": "mod-git-github-c-2",
+    "chapter": "mod-git-github-c-1",
     "knowledge_points": [],
     "estimated_time": 3
   },
@@ -211,7 +215,7 @@
       "合并"
     ],
     "difficulty": "medium",
-    "chapter": "mod-git-github-c-3",
+    "chapter": "mod-git-github-c-2",
     "knowledge_points": [],
     "estimated_time": 3
   },
@@ -248,7 +252,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-git-github-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "gt-kp-0012"
+    ],
     "estimated_time": 3
   },
   {
@@ -319,8 +325,10 @@
       "HEAD"
     ],
     "difficulty": "medium",
-    "chapter": "mod-git-github-c-3",
-    "knowledge_points": [],
+    "chapter": "mod-git-github-c-1",
+    "knowledge_points": [
+      "gt-kp-0024"
+    ],
     "estimated_time": 3
   },
   {
@@ -355,8 +363,10 @@
       "同步"
     ],
     "difficulty": "medium",
-    "chapter": "mod-git-github-c-1",
-    "knowledge_points": [],
+    "chapter": "mod-git-github-c-2",
+    "knowledge_points": [
+      "gt-kp-0008"
+    ],
     "estimated_time": 3
   },
   {
@@ -428,7 +438,9 @@
     ],
     "difficulty": "hard",
     "chapter": "mod-git-github-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "gt-kp-0014"
+    ],
     "estimated_time": 4
   },
   {
@@ -463,8 +475,10 @@
       "Pull Request"
     ],
     "difficulty": "easy",
-    "chapter": "mod-git-github-c-1",
-    "knowledge_points": [],
+    "chapter": "mod-git-github-c-3",
+    "knowledge_points": [
+      "gt-kp-0002"
+    ],
     "estimated_time": 2
   },
   {
@@ -500,7 +514,9 @@
     ],
     "difficulty": "hard",
     "chapter": "mod-git-github-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "gt-kp-0015"
+    ],
     "estimated_time": 4
   },
   {
@@ -614,7 +630,7 @@
       "CI/CD"
     ],
     "difficulty": "hard",
-    "chapter": "mod-git-github-c-2",
+    "chapter": "mod-git-github-c-3",
     "knowledge_points": [],
     "estimated_time": 4
   },
@@ -710,7 +726,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-git-github-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "gt-kp-0017"
+    ],
     "estimated_time": 2
   },
   {

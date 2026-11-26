@@ -1,6 +1,7 @@
 {
-  "short_name": "OpenSkill Module",
-  "name": "OpenSkill Galaxy — 学习自测模块",
+  "short_name": "Git 与 GitHub",
+  "name": "OpenSkill Galaxy — Git 与 GitHub 工程协作",
+  "description": "面向编程学习者开源协作者团队项目成员和准备实习的人系统学习Git基础版本控制分支合并冲突解决远程仓库GitHubPull RequestIssuesActionsPages项目协作规范和开源工作流的静态学习模块。",
   "icons": [
     {
       "src": "favicon.svg",
@@ -8,9 +9,10 @@
       "sizes": "any"
     }
   ],
-  "start_url": ".",
-  "background_color": "#fbfbfd",
-  "theme_color": "#4f46e5",
+  "start_url": "/module-git-github/",
+  "scope": "/module-git-github/",
+  "background_color": "#f4f5fa",
+  "theme_color": "#3039c9",
   "display": "standalone",
   "orientation": "portrait"
 }

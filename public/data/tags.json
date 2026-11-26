@@ -384,7 +384,8 @@
     "description": "Git标签：merge",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "merge"
+    "slug": "merge-gt-tag-043",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-044",
@@ -393,7 +394,8 @@
     "description": "Git标签：conflict",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "conflict"
+    "slug": "conflict-gt-tag-044",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-045",
@@ -420,7 +422,8 @@
     "description": "Git标签：rebase",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "rebase"
+    "slug": "rebase-gt-tag-047",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-048",
@@ -438,7 +441,8 @@
     "description": "Git标签：rebase",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "rebase"
+    "slug": "rebase-gt-tag-049",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-050",
@@ -546,7 +550,8 @@
     "description": "Git标签：checkout",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "checkout"
+    "slug": "checkout-gt-tag-061",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-062",
@@ -564,7 +569,8 @@
     "description": "Git标签：fetch",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "fetch"
+    "slug": "fetch-gt-tag-063",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-064",
@@ -573,7 +579,8 @@
     "description": "Git标签：pull",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "pull"
+    "slug": "pull-gt-tag-064",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-065",
@@ -690,7 +697,8 @@
     "description": "Git标签：review",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "review"
+    "slug": "review-gt-tag-077",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-078",
@@ -735,7 +743,8 @@
     "description": "Git标签：merge",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "merge"
+    "slug": "merge-gt-tag-082",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-083",
@@ -744,7 +753,8 @@
     "description": "Git标签：commit",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "commit"
+    "slug": "commit-gt-tag-083",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-084",
@@ -753,7 +763,8 @@
     "description": "Git标签：squash",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "squash"
+    "slug": "squash-gt-tag-084",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-085",
@@ -762,7 +773,8 @@
     "description": "Git标签：merge",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "merge"
+    "slug": "merge-gt-tag-085",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-086",
@@ -771,7 +783,8 @@
     "description": "Git标签：rebase",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "rebase"
+    "slug": "rebase-gt-tag-086",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-087",
@@ -780,7 +793,8 @@
     "description": "Git标签：merge",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "merge"
+    "slug": "merge-gt-tag-087",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-088",
@@ -798,7 +812,8 @@
     "description": "Git标签：merge",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "merge"
+    "slug": "merge-gt-tag-089",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-090",
@@ -816,7 +831,8 @@
     "description": "Git标签：merge",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "merge"
+    "slug": "merge-gt-tag-091",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-092",
@@ -834,7 +850,8 @@
     "description": "Git标签：merge",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "merge"
+    "slug": "merge-gt-tag-093",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-094",
@@ -861,7 +878,8 @@
     "description": "Git标签：resolve",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "resolve"
+    "slug": "resolve-gt-tag-096",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-097",
@@ -879,7 +897,8 @@
     "description": "Git标签：conflict",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "conflict"
+    "slug": "conflict-gt-tag-098",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-099",
@@ -924,7 +943,8 @@
     "description": "Git标签：merge",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "merge"
+    "slug": "merge-gt-tag-103",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-104",
@@ -942,7 +962,8 @@
     "description": "Git标签：diff",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "diff"
+    "slug": "diff-gt-tag-105",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-106",
@@ -951,7 +972,8 @@
     "description": "Git标签：tool",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "tool"
+    "slug": "tool-gt-tag-106",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-107",
@@ -1032,7 +1054,8 @@
     "description": "Git标签：push",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "push"
+    "slug": "push-gt-tag-115",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-116",
@@ -1122,7 +1145,8 @@
     "description": "Git标签：environment",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "environment"
+    "slug": "environment-gt-tag-125",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-126",
@@ -1140,7 +1164,8 @@
     "description": "Git标签：branch",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "branch"
+    "slug": "branch-gt-tag-127",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-128",
@@ -1149,7 +1174,8 @@
     "description": "Git标签：protection",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "protection"
+    "slug": "protection-gt-tag-128",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-129",
@@ -1176,7 +1202,8 @@
     "description": "Git标签：status",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "status"
+    "slug": "status-gt-tag-131",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-132",
@@ -1194,7 +1221,8 @@
     "description": "Git标签：required",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "required"
+    "slug": "required-gt-tag-133",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-134",
@@ -1203,7 +1231,8 @@
     "description": "Git标签：review",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "review"
+    "slug": "review-gt-tag-134",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-135",
@@ -1212,7 +1241,8 @@
     "description": "Git标签：code",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "code"
+    "slug": "code-gt-tag-135",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-136",
@@ -1239,7 +1269,8 @@
     "description": "Git标签：PR",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "pr"
+    "slug": "pr-gt-tag-138",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-139",
@@ -1302,7 +1333,8 @@
     "description": "Git标签：code",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "code"
+    "slug": "code-gt-tag-145",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-146",
@@ -1356,7 +1388,8 @@
     "description": "Git标签：issue",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "issue"
+    "slug": "issue-gt-tag-151",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-152",
@@ -1365,7 +1398,8 @@
     "description": "Git标签：template",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "template"
+    "slug": "template-gt-tag-152",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-153",
@@ -1374,7 +1408,8 @@
     "description": "Git标签：discussion",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "discussion"
+    "slug": "discussion-gt-tag-153",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-154",
@@ -1509,7 +1544,8 @@
     "description": "Git标签：deploy",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "deploy"
+    "slug": "deploy-gt-tag-168",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-169",
@@ -1599,7 +1635,8 @@
     "description": "Git标签：continuous",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "continuous"
+    "slug": "continuous-gt-tag-178",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-179",
@@ -1608,7 +1645,8 @@
     "description": "Git标签：deployment",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "deployment"
+    "slug": "deployment-gt-tag-179",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-180",
@@ -1626,7 +1664,8 @@
     "description": "Git标签：action",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "action"
+    "slug": "action-gt-tag-181",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-182",
@@ -1644,7 +1683,8 @@
     "description": "Git标签：workflow",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "workflow"
+    "slug": "workflow-gt-tag-183",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-184",
@@ -1662,7 +1702,8 @@
     "description": "Git标签：strategy",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "strategy"
+    "slug": "strategy-gt-tag-185",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-186",
@@ -1671,7 +1712,8 @@
     "description": "Git标签：strategy",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "strategy"
+    "slug": "strategy-gt-tag-186",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-187",
@@ -1680,7 +1722,8 @@
     "description": "Git标签：matrix",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "matrix"
+    "slug": "matrix-gt-tag-187",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-188",
@@ -1770,7 +1813,8 @@
     "description": "Git标签：service",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "service"
+    "slug": "service-gt-tag-197",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-198",
@@ -1779,7 +1823,8 @@
     "description": "Git标签：container",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "container"
+    "slug": "container-gt-tag-198",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-199",
@@ -1806,7 +1851,8 @@
     "description": "Git标签：environment",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "environment"
+    "slug": "environment-gt-tag-201",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-202",
@@ -1815,7 +1861,8 @@
     "description": "Git标签：variable",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "variable"
+    "slug": "variable-gt-tag-202",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-203",
@@ -1860,7 +1907,8 @@
     "description": "Git标签：release",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "release"
+    "slug": "release-gt-tag-207",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-208",
@@ -1905,7 +1953,8 @@
     "description": "Git标签：commit",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "commit"
+    "slug": "commit-gt-tag-212",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-213",
@@ -1995,7 +2044,8 @@
     "description": "Git标签：README",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "readme"
+    "slug": "readme-gt-tag-222",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-223",
@@ -2004,7 +2054,8 @@
     "description": "Git标签：LICENSE",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "license"
+    "slug": "license-gt-tag-223",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-224",
@@ -2013,7 +2064,8 @@
     "description": "Git标签：CONTRIBUTING",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "contributing"
+    "slug": "contributing-gt-tag-224",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-225",
@@ -2022,7 +2074,8 @@
     "description": "Git标签：CHANGELOG",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "changelog"
+    "slug": "changelog-gt-tag-225",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-226",
@@ -2031,7 +2084,8 @@
     "description": "Git标签：SECURITY",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "security"
+    "slug": "security-gt-tag-226",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-227",
@@ -2040,7 +2094,8 @@
     "description": "Git标签：SUPPORT",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "support"
+    "slug": "support-gt-tag-227",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-228",
@@ -2211,7 +2266,8 @@
     "description": "Git标签：deploy",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "deploy"
+    "slug": "deploy-gt-tag-246",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-247",
@@ -2220,7 +2276,8 @@
     "description": "Git标签：key",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "key"
+    "slug": "key-gt-tag-247",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-248",
@@ -2247,7 +2304,8 @@
     "description": "Git标签：token",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "token"
+    "slug": "token-gt-tag-250",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-251",
@@ -2265,7 +2323,8 @@
     "description": "Git标签：token",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "token"
+    "slug": "token-gt-tag-252",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-253",
@@ -2292,7 +2351,8 @@
     "description": "Git标签：github",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "github"
+    "slug": "github-gt-tag-255",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-256",
@@ -2301,7 +2361,8 @@
     "description": "Git标签：app",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "app"
+    "slug": "app-gt-tag-256",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-257",
@@ -2310,7 +2371,8 @@
     "description": "Git标签：webhook",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "webhook"
+    "slug": "webhook-gt-tag-257",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-258",
@@ -2328,7 +2390,8 @@
     "description": "Git标签：event",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "event"
+    "slug": "event-gt-tag-259",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-260",
@@ -2346,7 +2409,8 @@
     "description": "Git标签：push",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "push"
+    "slug": "push-gt-tag-261",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-262",
@@ -2355,7 +2419,8 @@
     "description": "Git标签：event",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "event"
+    "slug": "event-gt-tag-262",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-263",
@@ -2364,7 +2429,8 @@
     "description": "Git标签：pull_request",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "pull_request"
+    "slug": "pull_request-gt-tag-263",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-264",
@@ -2373,7 +2439,8 @@
     "description": "Git标签：event",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "event"
+    "slug": "event-gt-tag-264",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-265",
@@ -2382,7 +2449,8 @@
     "description": "Git标签：issue",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "issue"
+    "slug": "issue-gt-tag-265",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-266",
@@ -2391,7 +2459,8 @@
     "description": "Git标签：event",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "event"
+    "slug": "event-gt-tag-266",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-267",
@@ -2400,7 +2469,8 @@
     "description": "Git标签：discussion",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "discussion"
+    "slug": "discussion-gt-tag-267",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-268",
@@ -2409,7 +2479,8 @@
     "description": "Git标签：event",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "event"
+    "slug": "event-gt-tag-268",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-269",
@@ -2418,7 +2489,8 @@
     "description": "Git标签：star",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "star"
+    "slug": "star-gt-tag-269",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-270",
@@ -2427,7 +2499,8 @@
     "description": "Git标签：fork",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "fork"
+    "slug": "fork-gt-tag-270",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-271",
@@ -2436,7 +2509,8 @@
     "description": "Git标签：watch",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "watch"
+    "slug": "watch-gt-tag-271",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-272",
@@ -2445,7 +2519,8 @@
     "description": "Git标签：release",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "release"
+    "slug": "release-gt-tag-272",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-273",
@@ -2454,7 +2529,8 @@
     "description": "Git标签：workflow_run",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "workflow_run"
+    "slug": "workflow_run-gt-tag-273",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-274",
@@ -2463,7 +2539,8 @@
     "description": "Git标签：check",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "check"
+    "slug": "check-gt-tag-274",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-275",
@@ -2481,7 +2558,8 @@
     "description": "Git标签：check",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "check"
+    "slug": "check-gt-tag-276",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-277",
@@ -2499,7 +2577,8 @@
     "description": "Git标签：status",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "status"
+    "slug": "status-gt-tag-278",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-279",
@@ -2508,7 +2587,8 @@
     "description": "Git标签：deployment",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "deployment"
+    "slug": "deployment-gt-tag-279",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-280",
@@ -2517,7 +2597,8 @@
     "description": "Git标签：deployment",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "deployment"
+    "slug": "deployment-gt-tag-280",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-281",
@@ -2526,7 +2607,8 @@
     "description": "Git标签：status",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "status"
+    "slug": "status-gt-tag-281",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-282",
@@ -2535,7 +2617,8 @@
     "description": "Git标签：project",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "project"
+    "slug": "project-gt-tag-282",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-283",
@@ -2553,7 +2636,8 @@
     "description": "Git标签：project",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "project"
+    "slug": "project-gt-tag-284",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-285",
@@ -2571,7 +2655,8 @@
     "description": "Git标签：project",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "project"
+    "slug": "project-gt-tag-286",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-287",
@@ -2580,7 +2665,8 @@
     "description": "Git标签：board",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "board"
+    "slug": "board-gt-tag-287",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-288",
@@ -2589,7 +2675,8 @@
     "description": "Git标签：milestone",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "milestone"
+    "slug": "milestone-gt-tag-288",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-289",
@@ -2598,7 +2685,8 @@
     "description": "Git标签：issue",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "issue"
+    "slug": "issue-gt-tag-289",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-290",
@@ -2607,7 +2695,8 @@
     "description": "Git标签：label",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "label"
+    "slug": "label-gt-tag-290",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-291",
@@ -2616,7 +2705,8 @@
     "description": "Git标签：assignee",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "assignee"
+    "slug": "assignee-gt-tag-291",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-292",
@@ -2634,7 +2724,8 @@
     "description": "Git标签：team",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "team"
+    "slug": "team-gt-tag-293",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-294",
@@ -2643,7 +2734,8 @@
     "description": "Git标签：discussion",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "discussion"
+    "slug": "discussion-gt-tag-294",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-295",
@@ -2652,7 +2744,8 @@
     "description": "Git标签：comment",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "comment"
+    "slug": "comment-gt-tag-295",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-296",
@@ -2679,7 +2772,8 @@
     "description": "Git标签：commit",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "commit"
+    "slug": "commit-gt-tag-298",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-299",
@@ -2688,7 +2782,8 @@
     "description": "Git标签：status",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "status"
+    "slug": "status-gt-tag-299",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-300",
@@ -2697,7 +2792,8 @@
     "description": "Git标签：commit",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "commit"
+    "slug": "commit-gt-tag-300",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-301",
@@ -2706,7 +2802,8 @@
     "description": "Git标签：check",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "check"
+    "slug": "check-gt-tag-301",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-302",
@@ -2715,7 +2812,8 @@
     "description": "Git标签：CI",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "ci"
+    "slug": "ci-gt-tag-302",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-303",
@@ -2724,7 +2822,8 @@
     "description": "Git标签：check",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "check"
+    "slug": "check-gt-tag-303",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-304",
@@ -2733,7 +2832,8 @@
     "description": "Git标签：suite",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "suite"
+    "slug": "suite-gt-tag-304",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-305",
@@ -2742,7 +2842,8 @@
     "description": "Git标签：check",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "check"
+    "slug": "check-gt-tag-305",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-306",
@@ -2751,7 +2852,8 @@
     "description": "Git标签：run",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "run"
+    "slug": "run-gt-tag-306",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-307",
@@ -2868,7 +2970,8 @@
     "description": "Git标签:Git标签1",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签1"
+    "slug": "git标签1",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-320",
@@ -2877,7 +2980,8 @@
     "description": "Git标签:Git标签2",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签2"
+    "slug": "git标签2",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-321",
@@ -2886,7 +2990,8 @@
     "description": "Git标签:Git标签3",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签3"
+    "slug": "git标签3",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-322",
@@ -2895,7 +3000,8 @@
     "description": "Git标签:Git标签4",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签4"
+    "slug": "git标签4",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-323",
@@ -2904,7 +3010,8 @@
     "description": "Git标签:Git标签5",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签5"
+    "slug": "git标签5",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-324",
@@ -2913,7 +3020,8 @@
     "description": "Git标签:Git标签6",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签6"
+    "slug": "git标签6",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-325",
@@ -2922,7 +3030,8 @@
     "description": "Git标签:Git标签7",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签7"
+    "slug": "git标签7",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-326",
@@ -2931,7 +3040,8 @@
     "description": "Git标签:Git标签8",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签8"
+    "slug": "git标签8",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-327",
@@ -2940,7 +3050,8 @@
     "description": "Git标签:Git标签9",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签9"
+    "slug": "git标签9",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-328",
@@ -2949,7 +3060,8 @@
     "description": "Git标签:Git标签10",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签10"
+    "slug": "git标签10",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-329",
@@ -2958,7 +3070,8 @@
     "description": "Git标签:Git标签11",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签11"
+    "slug": "git标签11",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-330",
@@ -2967,7 +3080,8 @@
     "description": "Git标签:Git标签12",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签12"
+    "slug": "git标签12",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-331",
@@ -2976,7 +3090,8 @@
     "description": "Git标签:Git标签13",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签13"
+    "slug": "git标签13",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-332",
@@ -2985,7 +3100,8 @@
     "description": "Git标签:Git标签14",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签14"
+    "slug": "git标签14",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-333",
@@ -2994,7 +3110,8 @@
     "description": "Git标签:Git标签15",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签15"
+    "slug": "git标签15",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-334",
@@ -3003,7 +3120,8 @@
     "description": "Git标签:Git标签16",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签16"
+    "slug": "git标签16",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-335",
@@ -3012,7 +3130,8 @@
     "description": "Git标签:Git标签17",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签17"
+    "slug": "git标签17",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-336",
@@ -3021,7 +3140,8 @@
     "description": "Git标签:Git标签18",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签18"
+    "slug": "git标签18",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-337",
@@ -3030,7 +3150,8 @@
     "description": "Git标签:Git标签19",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签19"
+    "slug": "git标签19",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-338",
@@ -3039,7 +3160,8 @@
     "description": "Git标签:Git标签20",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签20"
+    "slug": "git标签20",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-339",
@@ -3048,7 +3170,8 @@
     "description": "Git标签:Git标签21",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签21"
+    "slug": "git标签21",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-340",
@@ -3057,7 +3180,8 @@
     "description": "Git标签:Git标签22",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签22"
+    "slug": "git标签22",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-341",
@@ -3066,7 +3190,8 @@
     "description": "Git标签:Git标签23",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签23"
+    "slug": "git标签23",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-342",
@@ -3075,7 +3200,8 @@
     "description": "Git标签:Git标签24",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签24"
+    "slug": "git标签24",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-343",
@@ -3084,7 +3210,8 @@
     "description": "Git标签:Git标签25",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签25"
+    "slug": "git标签25",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-344",
@@ -3093,7 +3220,8 @@
     "description": "Git标签:Git标签26",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签26"
+    "slug": "git标签26",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-345",
@@ -3102,7 +3230,8 @@
     "description": "Git标签:Git标签27",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签27"
+    "slug": "git标签27",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-346",
@@ -3111,7 +3240,8 @@
     "description": "Git标签:Git标签28",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签28"
+    "slug": "git标签28",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-347",
@@ -3120,7 +3250,8 @@
     "description": "Git标签:Git标签29",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签29"
+    "slug": "git标签29",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-348",
@@ -3129,7 +3260,8 @@
     "description": "Git标签:Git标签30",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签30"
+    "slug": "git标签30",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-349",
@@ -3138,7 +3270,8 @@
     "description": "Git标签:Git标签31",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签31"
+    "slug": "git标签31",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-350",
@@ -3147,7 +3280,8 @@
     "description": "Git标签:Git标签32",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签32"
+    "slug": "git标签32",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-351",
@@ -3156,7 +3290,8 @@
     "description": "Git标签:Git标签33",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签33"
+    "slug": "git标签33",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-352",
@@ -3165,7 +3300,8 @@
     "description": "Git标签:Git标签34",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签34"
+    "slug": "git标签34",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-353",
@@ -3174,7 +3310,8 @@
     "description": "Git标签:Git标签35",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签35"
+    "slug": "git标签35",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-354",
@@ -3183,7 +3320,8 @@
     "description": "Git标签:Git标签36",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签36"
+    "slug": "git标签36",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-355",
@@ -3192,7 +3330,8 @@
     "description": "Git标签:Git标签37",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签37"
+    "slug": "git标签37",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-356",
@@ -3201,7 +3340,8 @@
     "description": "Git标签:Git标签38",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签38"
+    "slug": "git标签38",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-357",
@@ -3210,7 +3350,8 @@
     "description": "Git标签:Git标签39",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签39"
+    "slug": "git标签39",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-358",
@@ -3219,7 +3360,8 @@
     "description": "Git标签:Git标签40",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签40"
+    "slug": "git标签40",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-359",
@@ -3228,7 +3370,8 @@
     "description": "Git标签:Git标签41",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签41"
+    "slug": "git标签41",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-360",
@@ -3237,7 +3380,8 @@
     "description": "Git标签:Git标签42",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签42"
+    "slug": "git标签42",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-361",
@@ -3246,7 +3390,8 @@
     "description": "Git标签:Git标签43",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签43"
+    "slug": "git标签43",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-362",
@@ -3255,7 +3400,8 @@
     "description": "Git标签:Git标签44",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签44"
+    "slug": "git标签44",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-363",
@@ -3264,7 +3410,8 @@
     "description": "Git标签:Git标签45",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签45"
+    "slug": "git标签45",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-364",
@@ -3273,7 +3420,8 @@
     "description": "Git标签:Git标签46",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签46"
+    "slug": "git标签46",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-365",
@@ -3282,7 +3430,8 @@
     "description": "Git标签:Git标签47",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签47"
+    "slug": "git标签47",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-366",
@@ -3291,7 +3440,8 @@
     "description": "Git标签:Git标签48",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签48"
+    "slug": "git标签48",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-367",
@@ -3300,7 +3450,8 @@
     "description": "Git标签:Git标签49",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签49"
+    "slug": "git标签49",
+    "editorialStatus": "draft"
   },
   {
     "id": "gt-tag-368",
@@ -3309,6 +3460,7 @@
     "description": "Git标签:Git标签50",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "git标签50"
+    "slug": "git标签50",
+    "editorialStatus": "draft"
   }
 ]
